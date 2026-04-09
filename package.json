@@ -1,0 +1,19 @@
+{
+  "name": "scribd-downloader",
+  "version": "1.0.0",
+  "description": "Scribd public-domain document downloader using Playwright",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/**/*.test.js"
+  },
+  "keywords": [],
+  "license": "GPL-3.0-or-later",
+  "dependencies": {
+    "cli-progress": "^3.12.0",
+    "ini": "^4.1.2",
+    "playwright": "^1.52.0",
+    "sanitize-filename": "^1.6.3"
+  }
+}
